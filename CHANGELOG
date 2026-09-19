@@ -1,5 +1,9 @@
 # CHANGELOG
 
+- v1.4.9
+  - upgrade deps & security patch
+  - upgrade to go toolchain 1.26.0
+
 - v1.4.3
   - upgrade deps & security patch
 
